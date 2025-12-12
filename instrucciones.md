@@ -1,0 +1,2 @@
+crear un comando que permita actualizar todos los valores, eliminando los csv antiguos y recibiendo ocomo parametro el periodo hacia atras que queremos consultar en formato numero de meses, ejemplo 
+/actualizar_datos 36 sería el comando para actualizar todo buscando 36 meses hacia atras, modifica lo que haya que modificar para que funcione de esta manera.

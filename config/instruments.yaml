@@ -1,0 +1,22 @@
+# Instruments Configuration for CoinGecko Data Extraction
+# Add new instruments following this format:
+#   - id: coingecko_id (from URL: coingecko.com/en/coins/{id})
+#     name: Display Name
+#     symbol: SYMBOL (uppercase)
+#     enabled: true/false
+
+instruments:
+  - id: ethereum
+    name: Ethereum
+    symbol: ETH
+    enabled: true
+
+  - id: bitcoin
+    name: Bitcoin
+    symbol: BTC
+    enabled: true
+
+  - id: solana
+    name: Solana
+    symbol: SOL
+    enabled: true

@@ -1,0 +1,15 @@
+instruments:
+  - id: ethereum
+    name: Ethereum
+    symbol: ETH
+    enabled: true
+
+  - id: bitcoin
+    name: Bitcoin
+    symbol: BTC
+    enabled: false
+
+  - id: solana
+    name: Solana
+    symbol: SOL
+    enabled: true
